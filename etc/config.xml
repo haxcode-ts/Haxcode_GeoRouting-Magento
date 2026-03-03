@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * Haxcode GeoRouting Default Configuration
+ *
+ * @category  Haxcode
+ * @package   Haxcode_GeoRouting
+ * @author    Haxcode
+ * @copyright Copyright (c) 2024 Haxcode
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Store:etc/config.xsd">
+    <default>
+        <georouting>
+            <general>
+                <enabled>0</enabled>
+                <canada_store_code>ca</canada_store_code>
+                <default_store_code>default</default_store_code>
+                <cookie_lifetime>30</cookie_lifetime>
+                <exclude_bots>1</exclude_bots>
+                <protect_checkout>1</protect_checkout>
+                <check_product_availability>1</check_product_availability>
+                <enable_hreflang>1</enable_hreflang>
+            </general>
+            <geoip>
+                <service>cloudflare</service>
+                <cloudflare_header>HTTP_CF_IPCOUNTRY</cloudflare_header>
+                <fallback_country>US</fallback_country>
+            </geoip>
+        </georouting>
+    </default>
+</config>
