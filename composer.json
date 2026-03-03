@@ -1,5 +1,5 @@
 {
-    "name": "haxcode/module-georouting",
+    "name": "haxcode/magento-georouting",
     "description": "Intelligent geo-based store routing for Magento 2 with SEO protection and product availability checking",
     "type": "magento2-module",
     "version": "1.0.0",
@@ -7,7 +7,7 @@
     "authors": [
         {
             "name": "Haxcode",
-            "email": "info@haxcode.com"
+            "email": "mail@haxcode.com"
         }
     ],
     "require": {
