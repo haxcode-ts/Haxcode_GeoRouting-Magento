@@ -1,0 +1,23 @@
+<?php
+/**
+ * Haxcode GeoRouting - Routing Template
+ *
+ * @category  Haxcode
+ * @package   Haxcode_GeoRouting
+ * @author    Haxcode
+ * @copyright Copyright (c) 2024 Haxcode
+ * @var \Haxcode\GeoRouting\Block\Routing $block
+ */
+?>
+<?php if ($block->isEnabled()): ?>
+<script type="text/x-magento-init">
+{
+    "*": {
+        "Haxcode_GeoRouting/js/georouting": {
+            "config": <?= /* @noEscape */ $block->getRoutingConfigJson() ?>,
+            "storeSwitchUrl": "<?= $block->escapeUrl($block->getStoreSwitchUrl()) ?>"
+        }
+    }
+}
+</script>
+<?php endif; ?>
